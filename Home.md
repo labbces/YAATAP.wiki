@@ -33,14 +33,14 @@ mamba install -c conda-forge -c bioconda snakemake
 Currently, the first part of our pipeline requires two files:
 
  * `config.yaml1`: configuration file that provides the path to each software used in this step.
- * `samples_TEST.csv`: 
+ * `samples_TEST.csv`: a tuple with samples (Sorghum RNA-Seq runs) to be used when testing the pipeline.
  
 ## PART 2: 
 
 Part 2 requires two files as well:
  * `config.yaml2`: configuration file that provides the path to each software used in this step.
- * `samples_TEST.csv`: 
- * `parts.csv`:
+ * `samples_TEST.csv`: a tuple with samples (Sorghum RNA-Seq runs) to be used when testing the pipeline.
+ * `parts.csv`: 
 
 # Actual execution of Snakemake
 
@@ -57,3 +57,4 @@ module load miniconda3
 conda activate snakemake_racs
 snakemake -p -s Snakefile1 --cluster "qsub -q all.q -V -cwd -l h={params.server} -pe smp {threads} -l mem_free={resources.mem_free}G" --jobs 10
 ```
+
