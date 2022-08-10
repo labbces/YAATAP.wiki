@@ -18,3 +18,10 @@ module load miniconda3
 conda create -n snakemake_racs
 conda install -n snakemake_racs -c conda-forge mamba
 ```
+
+Next, we installed Snakemake with `mamba` in the activated environment ("snakemake_racs" in this example):
+
+```bash
+conda activate snakemake_racs
+mamba install -c conda-forge -c bioconda snakemake
+```
