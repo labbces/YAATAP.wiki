@@ -25,3 +25,35 @@ Next, we installed Snakemake with `mamba` in the activated environment ("snakema
 conda activate snakemake_racs
 mamba install -c conda-forge -c bioconda snakemake
 ```
+
+# Files used to execute Snakemake
+
+## PART 1: 
+
+Currently, the first part of our pipeline requires two files:
+
+ * `config.yaml1`: configuration file that provides the path to each software used in this step.
+ * `samples_TEST.csv`: 
+ 
+## PART 2: 
+
+Part 2 requires two files as well:
+ * `config.yaml2`: configuration file that provides the path to each software used in this step.
+ * `samples_TEST.csv`: 
+ * `parts.csv`:
+
+# Actual execution of Snakemake
+
+In our server, we execute snakemake with the `screen` utility:
+
+```bash
+screen
+```
+
+After screen was activated, all it is necessary:
+
+```bash
+module load miniconda3
+conda activate snakemake_racs
+snakemake -p -s Snakefile1 --cluster "qsub -q all.q -V -cwd -l h={params.server} -pe smp {threads} -l mem_free={resources.mem_free}G" --jobs 10
+```
