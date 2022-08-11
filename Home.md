@@ -59,3 +59,4 @@ conda activate snakemake_racs
 snakemake -p -s Snakefile1 --cluster "qsub -q all.q -V -cwd -l h={params.server} -pe smp {threads} -l mem_free={resources.mem_free}G" --jobs 10
 ```
 
+After running snakemake, we detach from the screen session with `CTRL + A + D` (see [this Linuxize tutorial](https://linuxize.com/post/how-to-use-linux-screen/) for more details on running `screen`)
