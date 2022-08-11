@@ -34,6 +34,7 @@ Currently, the first part of our pipeline requires two files:
 
  * `config.yaml1`: configuration file that provides the path to each software used in this step.
  * `samples_TEST.csv`: a tuple with samples (Sorghum RNA-Seq runs) to be used when testing the pipeline.
+ * `MyAssembly_TEST/GCF_000003195.3_rna.fna`: FASTA file with the Sorghum transcriptome downloaded from NCBI (under the accession `GCF_000003195.3`).
  
 ## PART 2: 
 
