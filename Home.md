@@ -45,6 +45,8 @@ Part 2 requires two files as well:
 
 # Actual execution of Snakemake
 
+To save disk space, we keep a compressed version of the transcriptome in the repository (`MyAssembly_TEST/GCF_000003195.3_rna.fna.gz`). Make sure you decompress it (using `gzip`) before running the pipeline.
+
 In our server, we execute snakemake with the `screen` utility:
 
 ```bash
